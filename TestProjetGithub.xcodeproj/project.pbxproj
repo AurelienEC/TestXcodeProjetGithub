@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0DA793AB2E5604170017244B /* ReadMe.md in Sources */ = {isa = PBXBuildFile; fileRef = 0DA793A92E5604130017244B /* ReadMe.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		0DA7938D2E5603050017244B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		0DA7937F2E5603030017244B /* TestProjetGithub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestProjetGithub.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0DA7938C2E5603050017244B /* TestProjetGithubTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestProjetGithubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0DA793962E5603050017244B /* TestProjetGithubUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestProjetGithubUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DA793A92E5604130017244B /* ReadMe.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = ReadMe.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +84,7 @@
 				0DA7938F2E5603050017244B /* TestProjetGithubTests */,
 				0DA793992E5603050017244B /* TestProjetGithubUITests */,
 				0DA793802E5603030017244B /* Products */,
+				0DA793A92E5604130017244B /* ReadMe.md */,
 			);
 			sourceTree = "<group>";
 		};
@@ -243,6 +249,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0DA793AB2E5604170017244B /* ReadMe.md in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
